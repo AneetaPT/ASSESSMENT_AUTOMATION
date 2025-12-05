@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-05T15:40:43 IST" name="Suite" finished-at="2025-12-05T15:40:54 IST" duration-ms="11385">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@2525ff7e]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-12-05T15:40:43 IST" name="Test" finished-at="2025-12-05T15:40:54 IST" duration-ms="11347">
+      <class name="testrunner">
+        <test-method is-config="true" signature="setUpClass()[pri:0, instance:testrunner@2525ff7e]" started-at="2025-12-05T15:40:43 IST" name="setUpClass" finished-at="2025-12-05T15:40:43 IST" duration-ms="572" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper, io.cucumber.testng.FeatureWrapper)[pri:0, instance:testrunner@2525ff7e]" started-at="2025-12-05T15:40:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-12-05T15:40:54 IST" duration-ms="10686" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["verify user can logout"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Optional[Verify logout functionality]"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testrunner@2525ff7e]" started-at="2025-12-05T15:40:54 IST" name="tearDownClass" finished-at="2025-12-05T15:40:54 IST" duration-ms="55" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- testrunner -->
+    </test> <!-- Test -->
+    <test started-at="2025-12-05T15:40:54 IST" name="Test1" finished-at="2025-12-05T15:40:54 IST" duration-ms="1">
+      <class name="utilities.extentreports">
+        <test-method is-config="true" signature="beforesuite()[pri:0, instance:utilities.extentreports@61386958]" started-at="2025-12-05T15:40:43 IST" name="beforesuite" finished-at="2025-12-05T15:40:43 IST" duration-ms="215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforesuite -->
+        <test-method is-config="true" signature="aftersuite()[pri:0, instance:utilities.extentreports@61386958]" started-at="2025-12-05T15:40:54 IST" name="aftersuite" finished-at="2025-12-05T15:40:55 IST" duration-ms="360" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- aftersuite -->
+      </class> <!-- utilities.extentreports -->
+    </test> <!-- Test1 -->
+  </suite> <!-- Suite -->
+</testng-results>

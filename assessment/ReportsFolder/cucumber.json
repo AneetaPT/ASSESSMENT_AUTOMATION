@@ -1,0 +1,96 @@
+[
+  {
+    "line": 2,
+    "elements": [
+      {
+        "start_timestamp": "2025-12-05T10:10:44.109Z",
+        "before": [
+          {
+            "result": {
+              "duration": 4178678800,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.hooks.before()"
+            }
+          }
+        ],
+        "line": 5,
+        "name": "verify user can logout",
+        "description": "",
+        "id": "verify-logout-functionality;verify-user-can-logout",
+        "after": [
+          {
+            "result": {
+              "duration": 256004700,
+              "status": "passed"
+            },
+            "match": {
+              "location": "stepdefinition.hooks.after()"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 2512772900,
+              "status": "passed"
+            },
+            "line": 6,
+            "name": "user is in the homepage page to perform logout",
+            "match": {
+              "location": "stepdefinition.logout.user_is_in_the_homepage_page_to_perform_logout()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 3357500900,
+              "status": "passed"
+            },
+            "line": 7,
+            "name": "user click on logout",
+            "match": {
+              "location": "stepdefinition.logout.user_click_on_logout()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 34998900,
+              "status": "passed"
+            },
+            "line": 8,
+            "name": "user logged out successfully",
+            "match": {
+              "location": "stepdefinition.logout.user_logged_out_successfully()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@logout"
+          }
+        ]
+      }
+    ],
+    "name": "Verify logout functionality",
+    "description": "",
+    "id": "verify-logout-functionality",
+    "keyword": "Feature",
+    "uri": "file:features/logout.feature",
+    "tags": [
+      {
+        "name": "@logout",
+        "type": "Tag",
+        "location": {
+          "line": 1,
+          "column": 1
+        }
+      }
+    ]
+  }
+]
